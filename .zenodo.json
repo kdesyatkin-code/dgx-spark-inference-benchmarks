@@ -1,0 +1,15 @@
+{
+  "title": "Independent NVIDIA DGX Spark Inference Benchmarks — Strata vs Ollama (195 measurements)",
+  "language": "eng",
+  "upload_type": "dataset",
+  "license": "CC-BY-4.0",
+  "keywords": ["dgx-spark", "nvidia", "gb10", "ollama", "strata", "qwen", "llm-inference", "benchmark", "local-llm", "agentic-ai", "energy-measurement"],
+  "authors": [
+    { "name": "Desyatkin, Konstantin", "orcid": "0009-0003-0223-5671" }
+  ],
+  "description": "<p>Independent controlled measurements of local LLM inference on a single NVIDIA DGX Spark (GB10, 128 GB unified memory), comparing Strata and Ollama serving stacks. Release v1.1.x contains 195 measurements in two studies: 75 exploratory runs (Qwen3.6-35B-A3B Q8_0, 45 runs; Qwen3.8-Flash-Next UD-Q2_K_XL, 30 runs) and 120 controlled runs with Qwen3.8-Flash-Next UD-IQ4_XS-v31 (four repetitions per test case, 256K context on both engines).</p><p>Headline controlled results: Strata executed the full battery in 933.91 s vs 1632.40 s for Ollama (1.75x); Hermes Agent task suite 530.61 s vs 877.38 s (1.65x); measured GPU energy 15.43 Wh vs 22.90 Wh (−32.6%); functional checks 36/36 on both stacks. Central finding: faster token-level inference does not necessarily translate into faster agent task completion.</p><p>Materials: raw result files, test prompts, methodology, SHA256 manifest, bilingual (RU/EN) reports. Figures reflect controlled experiments, not production workloads; v1.0 study limitations are documented in the reports.</p>",
+  "related_identifiers": [
+    { "identifier": "https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks", "relation": "isSupplementTo", "resource_type": "software" }
+  ],
+  "access_right": "open"
+}
