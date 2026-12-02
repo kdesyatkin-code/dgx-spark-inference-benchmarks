@@ -12,3 +12,9 @@ Key finding: faster direct decode does not necessarily yield faster agent task c
 [Russian overview](README_RU.md) · [Methodology](methodology/README.md) · [All 75 measurements](measurements.csv) · [Evidence status](EVIDENCE.md) · [Publication drafts](community/README.md)
 
 **v1.0:** both Flash-Next exports included; all 15 Ollama wall measurements and fixture hashes verified against the original export. No statistical significance claim. The planned IQ4 series is not included.
+
+## Citation
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739671.svg)](https://doi.org/10.5281/zenodo.24739671)
+
+> Desyatkin, K. (2026). *Independent NVIDIA DGX Spark Inference Benchmarks — Strata vs Ollama (195 measurements)* [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24739671 (CC BY 4.0)
