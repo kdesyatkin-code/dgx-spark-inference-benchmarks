@@ -5,3 +5,9 @@
 [Таблица всех измерений](measurements.csv). Два исследования не объединяются в единый рейтинг движков.
 
 Комплект v1.0: оба исходных архива Flash-Next включены; все 15 измерений времени Ollama и хеши заданий сверены. Новая серия IQ4 ещё не проведена.
+
+## Цитирование
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24739671.svg)](https://doi.org/10.5281/zenodo.24739671)
+
+> Десяткин К. Independent NVIDIA DGX Spark Inference Benchmarks — Strata vs Ollama (195 measurements) : данные исследования. — Zenodo, 2026. — DOI: 10.5281/zenodo.24739671. Лицензия CC BY 4.0.
