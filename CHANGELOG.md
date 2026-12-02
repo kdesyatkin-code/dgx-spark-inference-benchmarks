@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026-12-02 — metadata correction (main branch)
+
+- Corrected citation title and metadata (`.zenodo.json`, `CITATION.cff`, READMEs) from "195 measurements" to **"75 measurements"**, matching the data actually shipped in this release and the accepted results.
+- Removed headline figures of the not-yet-accepted IQ4 controlled series (120 runs) from all public-facing text; that series is under study and is out of scope until accepted.
+- Zenodo record updated accordingly via versioned metadata correction (existing DOI kept); the archived v1.1.x release snapshots are left as historical artifacts.
+- No experimental materials or results changed.
+
 ## 2026-12-02 — v1.1.1 (metadata only)
 
 - Added CC BY 4.0 `LICENSE` (owner-approved).
