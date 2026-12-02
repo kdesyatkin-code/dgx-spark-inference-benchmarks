@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use these benchmarks, please cite the release."
+type: dataset
+license: CC-BY-4.0
+title: "Independent NVIDIA DGX Spark Inference Benchmarks — Strata vs Ollama (195 measurements)"
+repository-code: "https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks"
+authors:
+  - family-names: "Desyatkin"
+    given-names: "Konstantin"
+    orcid: "https://orcid.org/0009-0003-0223-5671"
+version: "1.1.1"
+date-released: "2026-12-02"
