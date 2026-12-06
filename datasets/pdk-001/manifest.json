@@ -1,0 +1,99 @@
+{
+  "name": "PDK-001 open reproducibility kit — waves 1-3 data, analysis waves 1-5",
+  "built_utc": "2026-12-06T12:39:35+00:00",
+  "license": "CC-BY-4.0 (public release subject to owner approval and rights clearance)",
+  "languages": [
+    "ru"
+  ],
+  "components": {
+    "runs.csv": "2695 task-repeat records, original measurements and verdicts, restored diagnostics for 2521 records, original and released answer hashes",
+    "tasks.csv": "33 frozen task definitions; 29 used; four not launched",
+    "benchmark.jsonl": "2695 released answers; null for missing numeric observations; separate original/released hashes",
+    "telemetry.csv": "116 engine segment rows, series 1–15 only",
+    "scripts/compute_metrics.py": "штатный инструмент пересчёта метрик из runs.csv (S, C, P, N, ρ, Ф-3)",
+    "README.md": "описание набора, методика, поля, ограничения, воспроизведение",
+    "LICENSE": "условия использования"
+  },
+  "run_status_legend": {
+    "полный": "все 6 повторов завершены (174 задачи)",
+    "частичный": "прогон прерван или дан лишь фрагмент (см. note)",
+    "вне реестра": "незарегистрированная попытка 30.11.2026 (u1, u2, u4), включена как частично результативная"
+  },
+  "unregistered_run_mapping": {
+    "u1_125016": "незарегистрированная NVFP4-попытка 30.11 12:50:16 (45 задач в анализе)",
+    "u2_134408": "незарегистрированная NVFP4-попытка 30.11 13:44:08 (8 задач, дым-тест, wall не измерена)",
+    "u4_170523": "незарегистрированный Q2-обломок 30.11 17:05:23 (8 задач)"
+  },
+  "excluded_attempts": {
+    "attempt_170232": "174 records, zero tokens, 227.791 s recorded client wall total; technical failures, no usable inference measurements"
+  },
+  "anonymization": {
+    "removed": [
+      "Private workspace paths and example infrastructure names in model answers replaced with stable placeholders/neutral labels. Internal instruction and artifact-type identifiers neutralized. Local raw event paths and private original logs excluded."
+    ],
+    "retained": [
+      "Public author and repository links, role labels, experiment timestamps, model/configuration names and engine versions, original answer hashes and measurement values."
+    ],
+    "method": "Pseudonymization and targeted redaction; not an assurance of irreversible anonymization."
+  },
+  "facts": {
+    "rows": 2695,
+    "p5_rows": 2521,
+    "single_channel_rows": 174,
+    "series_count": 19,
+    "series": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "u1_125016",
+      "u2_134408",
+      "u4_170523"
+    ],
+    "battery_files": 33,
+    "used_cases": 29,
+    "missing_tasks": [],
+    "extra_tasks_not_run": [
+      "sanity-T1",
+      "sanity-T2",
+      "sanity-T3",
+      "sanity-T4"
+    ],
+    "diagnostics_restored_rows": 2521,
+    "diagnostics_not_available_rows": 174,
+    "telemetry_rows": 116,
+    "prior_answer_digest_differences": 60,
+    "additional_response_edits": 102,
+    "published_answer_digest_differences": 106,
+    "missing_original_answer_digest": 12,
+    "jsonl_missing_fields_normalized_to_null": {
+      "wall_s": 56,
+      "tokens_input": 12,
+      "tokens_output": 12,
+      "tokens_cache_read": 12,
+      "exit_code": 12
+    }
+  },
+  "release": "1.1",
+  "revision_date": "2026-12-06",
+  "initial_sanitized_utc": "2026-12-06T16:20:00+03:00",
+  "reproducibility": {
+    "aggregate_metrics": "scripts/compute_metrics.py",
+    "original_scorer_v2_included": false,
+    "original_scorer_v2_sha256": "2f2e6d0e1e84d42c750b9f7cdc15aafa8eeb3b46463906d067678b6b2836e483",
+    "original_event_logs_included": false,
+    "rho": "median of individual ratios by series/repeat, then median of these medians; repeat 2+ is not necessarily plateau"
+  }
+}
