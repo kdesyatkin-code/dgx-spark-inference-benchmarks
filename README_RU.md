@@ -9,6 +9,8 @@
 
 Релиз: [`pdk-001-v1.1`](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks/releases/tag/pdk-001-v1.1) (архив утверждённого датасета).
 
+Запись датасета на Zenodo (DOI версии): [10.5281/zenodo.24907705](https://doi.org/10.5281/zenodo.24907705).
+
 *English edition:* [README.md](README.md).
 
 

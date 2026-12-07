@@ -5,6 +5,7 @@ Open experimental dataset of the study of **tokenomics of a digital company and 
 128 GiB unified memory), under a frozen battery of representative digital-company agent tasks with
 8 concurrent AI workers (one single-channel comparison), 6 repeats per complete configuration. Companion publications:
 [GitHub](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks) ·
+[Zenodo (PDK-001 dataset, DOI 10.5281/zenodo.24907705)](https://doi.org/10.5281/zenodo.24907705) ·
 [Zenodo](https://doi.org/10.5281/zenodo.24739671).
 
 **Citation / license:** see `LICENSE` (CC BY 4.0). Russian edition below the English one.
@@ -162,6 +163,7 @@ MoE-модели `Qwen3.8-Flash-Next` на одной одноплатной м�
 объединённой памяти) на замороженной батарее задач агентов цифровой компании, 8 одновременных
 ИИ-работников (№16 — 1 канал), 6 повторов на полную конфигурацию. Сопутствующие публикации:
 [GitHub](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks) ·
+[Zenodo (PDK-001 dataset, DOI 10.5281/zenodo.24907705)](https://doi.org/10.5281/zenodo.24907705) ·
 [Zenodo](https://doi.org/10.5281/zenodo.24739671). Лицензия — в файле `LICENSE`.
 
 Разделы полностью соответствуют английской редакции: §1 цели программы; §2 оборудование;

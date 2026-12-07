@@ -16,6 +16,8 @@ Key finding: faster direct decode does not necessarily yield faster agent task c
 
 Release: [`pdk-001-v1.1`](https://github.com/kdesyatkin-code/dgx-spark-inference-benchmarks/releases/tag/pdk-001-v1.1) (archive of the approved dataset).
 
+Zenodo dataset record (versioned DOI): [10.5281/zenodo.24907705](https://doi.org/10.5281/zenodo.24907705).
+
 *Russian edition of this dataset section:* [README_RU.md](README_RU.md).
 
 
