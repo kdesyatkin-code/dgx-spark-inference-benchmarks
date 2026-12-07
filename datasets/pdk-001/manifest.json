@@ -1,6 +1,5 @@
 {
   "name": "PDK-001 open reproducibility kit — waves 1-3 data, analysis waves 1-5",
-  "built_utc": "2026-12-06T12:39:35+00:00",
   "license": "CC-BY-4.0 (public release subject to owner approval and rights clearance)",
   "languages": [
     "ru"
@@ -12,7 +11,9 @@
     "telemetry.csv": "116 engine segment rows, series 1–15 only",
     "scripts/compute_metrics.py": "штатный инструмент пересчёта метрик из runs.csv (S, C, P, N, ρ, Ф-3)",
     "README.md": "описание набора, методика, поля, ограничения, воспроизведение",
-    "LICENSE": "условия использования"
+    "LICENSE": "условия использования",
+    "HASHES.txt": "SHA-256 checksums of the eight other release files (including README.md and manifest.json)",
+    "manifest.json": "Release metadata, component inventory, measurement coverage and disclosure limitations"
   },
   "run_status_legend": {
     "полный": "все 6 повторов завершены (174 задачи)",
@@ -95,5 +96,9 @@
     "original_scorer_v2_sha256": "2f2e6d0e1e84d42c750b9f7cdc15aafa8eeb3b46463906d067678b6b2836e483",
     "original_event_logs_included": false,
     "rho": "median of individual ratios by series/repeat, then median of these medians; repeat 2+ is not necessarily plateau"
-  }
+  },
+  "documentation_languages": [
+    "en",
+    "ru"
+  ]
 }

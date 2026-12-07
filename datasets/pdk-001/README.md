@@ -8,14 +8,14 @@ Open experimental dataset of the study of **tokenomics of a digital company and 
 [Zenodo (PDK-001 dataset, DOI 10.5281/zenodo.24907705)](https://doi.org/10.5281/zenodo.24907705) ·
 [Zenodo](https://doi.org/10.5281/zenodo.24739671).
 
-**Citation / license:** see `LICENSE` (CC BY 4.0). Russian edition below the English one.
+**Citation / license:** see `LICENSE` (CC BY 4.0). Russian summary below the English text.
 
 ## 1. Study goals
 
 Programme PDK-001 ("tokenomics of a digital company"), waves 1–3 measurements, analysis waves 1–5.
 Goals, as approved in the programme (no post-hoc goals are added):
 
-1. Measure how an inference stack configuration (model quantization build, expert-table placement tier,
+1. Measure how an inference stack configuration (model quantization build, PLE-table placement tier,
    conversation/prefix caches, resident KV, row-cache, batching organization) affects throughput,
    task-token cost and answer quality for an *agentic* workload of a digital company.
 2. Establish a reproducible single-channel and 8-channel baseline for one open model on one edge machine.
@@ -98,7 +98,7 @@ tests and cluster bootstrap over tasks; per-task expected values are in `tasks.c
 3. **Initial vs best configuration: ×3.77** (70.13 → 264.18 tasks/h); the joint change of weight build and PLE placement (run #1→#2) gives ×1.84; this is not an isolated quantization effect. Subsequent configurations differ in cache/organization settings.
 4. **Quantization build showed no statistically significant quality difference** across the battery (pooled 93.7% vs 93.3%; paired McNemar p > 0.38), while NVFP4 runs were 3–4× slower; token cost per correct answer: Q2 −7.3%.
 5. **Cache warm-up:** median reuse share ρ jumps from 82.79% (repeat 1, cold) to 99.82% (subsequent repeats ≥2, not necessarily a plateau), +17.02 pp; the concurrency class shows the largest gain (ρ 42% → 99%, duration ratio ×2.21).
-6. **Memory levers are mostly negative or neutral:** kv-resident 64K −19.9%, conv-slots 16 −4.8%, mmap −8.8%, prefill 32K ≈ 0 (vs base #8, warm repeats); only conv-cache 26 GiB was positive (+6.3%, borderline noise). Pinning the 26.8 GiB expert table in RAM was catastrophic (run #3, aborted). The SSD conversation-cache spill tier was saturated at its 32 GiB cap in all eight lever runs.
+6. **Memory levers are mostly negative or neutral:** kv-resident 64K −19.9%, conv-slots 16 −4.8%, mmap −8.8%, prefill 32K ≈ 0 (vs base #8, warm repeats); only conv-cache 26 GiB was positive (+6.3%, borderline noise). Pinning the 26.8 GiB PLE table in RAM was catastrophic (run #3, aborted); this is distinct from resident placement of expert weights. The SSD conversation-cache spill tier was saturated at its 32 GiB cap in all eight lever runs.
 7. **Quality is flat across speed:** per-class accuracy ranges from 73.6% (16k record class) to 98.5% (retrieval), with the fastest configuration scoring within the same band as the slowest.
 
 ## 8. Limitations
@@ -141,11 +141,11 @@ Outputs: per-series S/C/P/N and token-cost table, verdict distribution, per-conf
 ρ by (series, repeat) with cold/subsequent-repeat medians, Ф-3 ratio, per-class accuracy. Pure stdlib Python,
 no external dependencies; deterministic; no network access.
 
-File integrity (sha256; the README lists hashes of all kit files except itself):
+File integrity (SHA-256; this block lists the seven other content files; HASHES.txt also covers README.md. HASHES.txt does not hash itself):
 
 ```
 76649227e2f7257bc9bc001d927a2fddf8610a6b8988e2f499d9b58390a9d85d  LICENSE
-261326afac8b303cfd955f54dba3c7d4608febb5b962672fc471decdab692e2f  manifest.json
+22416229247c8da5c19effd1e0ef67d0302ae74533066bc5c285d3419c1c136f  manifest.json
 0e5ea8b92cc61416677489703fff9a689fcb5c72166d2fd82d40fd338e12d52e  runs.csv
 f7ca33185588cc7c92ecd081ca80ebc2364a41e1acd928a3eba53161a96909e0  tasks.csv
 19a9a5bbba7ed4475371036308f3cb5baf006f5a38c5380a94daba52d20fdc83  telemetry.csv
@@ -155,7 +155,7 @@ f7ca33185588cc7c92ecd081ca80ebc2364a41e1acd928a3eba53161a96909e0  tasks.csv
 
 ---
 
-# Русская редакция
+# Русское резюме
 
 Открытый экспериментальный набор данных исследования **токеномики цифровой компании и автономного
 локального ИИ** (программа ПДК-001, измерения волн 1–3). 19 включённых прогонов (15 полных, 4 частичных) бенчмарка одной открытой
@@ -166,7 +166,7 @@ MoE-модели `Qwen3.8-Flash-Next` на одной одноплатной м�
 [Zenodo (PDK-001 dataset, DOI 10.5281/zenodo.24907705)](https://doi.org/10.5281/zenodo.24907705) ·
 [Zenodo](https://doi.org/10.5281/zenodo.24739671). Лицензия — в файле `LICENSE`.
 
-Разделы полностью соответствуют английской редакции: §1 цели программы; §2 оборудование;
+Краткое содержание английской редакции: §1 цели программы; §2 оборудование;
 §3 конфигурации (таблица серий с исходной нумерацией прогонов: 15 полных, 4 частично результативных,
 1 пустой запуск исключён — всего 20 попыток); §4 выборка (батарея 33 файла, использовано 29,
 `sanity-T1..T4` не запускались); §5 методика метрик (S/C/P/N, доля переиспользования ρ по
